@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = """Santal 33, kitchen-bench version - 10.00 g concentrate
+ENTRY = """Santal 33, kitchen-bench version - 10.00 g concentrate (weights sum to 10.00 g)
 Top: cardamom essential oil 0.30 g; violet leaf absolute (10% in DPG) 0.20 g.
 Heart: orris butter 0.20 g; alpha-isomethyl ionone 0.70 g.
 Base: sandalwood oil 3.20 g; amyris oil 1.30 g; Virginia cedarwood oil 1.00 g; Iso E Super 1.50 g; ethylene brassylate musk 0.80 g; ambroxan 0.30 g; labdanum absolute 0.25 g; birch tar (10% in DPG) 0.20 g; vanillin 0.05 g.
